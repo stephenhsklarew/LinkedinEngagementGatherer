@@ -1,0 +1,159 @@
+{
+  "generated_at": "20251109_132843",
+  "summary": {
+    "total_posts": 11,
+    "date_range_days": 30,
+    "metrics": {
+      "IMPRESSION": 31577,
+      "MEMBERS_REACHED": 19557,
+      "REACTION": 1041,
+      "COMMENT": 273,
+      "RESHARE": 351
+    },
+    "engagement_rate": 0.05272825157551382,
+    "avg_per_post": {
+      "IMPRESSION": 2870.6363636363635,
+      "MEMBERS_REACHED": 1777.909090909091,
+      "REACTION": 94.63636363636364,
+      "COMMENT": 24.818181818181817,
+      "RESHARE": 31.90909090909091
+    },
+    "engagement_breakdown": {
+      "reactions": 0.6252252252252253,
+      "comments": 0.16396396396396395,
+      "reshares": 0.21081081081081082
+    }
+  },
+  "top_posts": [
+    {
+      "post": "<Post(id=19, post_id='post_8', created_at='2025-09-19 13:28:36.711102')>",
+      "count": 7392,
+      "post_urn": "urn:li:share:post_8_ABC1106",
+      "content": "Data visualization showing incredible growth [Chart]",
+      "created_at": "2025-09-19 13:28:36.711102",
+      "post_type": "IMAGE",
+      "metrics": {
+        "IMPRESSION": 7392,
+        "MEMBERS_REACHED": 2803,
+        "REACTION": 140,
+        "COMMENT": 53,
+        "RESHARE": 17
+      },
+      "engagement_rate": 0.028409090909090908
+    },
+    {
+      "post": "<Post(id=15, post_id='post_15', created_at='2025-10-04 13:28:36.711131')>",
+      "count": 6387,
+      "post_urn": "urn:li:share:post_15_ABC4150",
+      "content": "Just finished an amazing project on AI and machine learning! \ud83d\ude80",
+      "created_at": "2025-10-04 13:28:36.711131",
+      "post_type": "TEXT",
+      "metrics": {
+        "IMPRESSION": 6387,
+        "MEMBERS_REACHED": 2147,
+        "REACTION": 108,
+        "COMMENT": 60,
+        "RESHARE": 20
+      },
+      "engagement_rate": 0.029434789416001254
+    },
+    {
+      "post": "<Post(id=17, post_id='post_1', created_at='2025-09-30 13:28:36.711057')>",
+      "count": 5376,
+      "post_urn": "urn:li:share:post_1_ABC2824",
+      "content": "Excited to share some insights from my recent work experience",
+      "created_at": "2025-09-30 13:28:36.711057",
+      "post_type": "TEXT",
+      "metrics": {
+        "IMPRESSION": 5376,
+        "MEMBERS_REACHED": 3945,
+        "REACTION": 212,
+        "COMMENT": 67,
+        "RESHARE": 35
+      },
+      "engagement_rate": 0.058407738095238096
+    },
+    {
+      "post": "<Post(id=12, post_id='post_13', created_at='2025-10-06 13:28:36.711123')>",
+      "count": 4969,
+      "post_urn": "urn:li:share:post_13_ABC3045",
+      "content": "Published a new article on LinkedIn: 'The Future of Work'",
+      "created_at": "2025-10-06 13:28:36.711123",
+      "post_type": "ARTICLE",
+      "metrics": {
+        "IMPRESSION": 4969,
+        "MEMBERS_REACHED": 2523,
+        "REACTION": 30,
+        "COMMENT": 59,
+        "RESHARE": 10
+      },
+      "engagement_rate": 0.019923525860334072
+    },
+    {
+      "post": "<Post(id=5, post_id='post_2', created_at='2025-10-25 13:28:36.711074')>",
+      "count": 4804,
+      "post_urn": "urn:li:share:post_2_ABC4657",
+      "content": "Data visualization showing incredible growth [Chart]",
+      "created_at": "2025-10-25 13:28:36.711074",
+      "post_type": "IMAGE",
+      "metrics": {
+        "IMPRESSION": 4804,
+        "MEMBERS_REACHED": 2634,
+        "REACTION": 36,
+        "COMMENT": 11,
+        "RESHARE": 30
+      },
+      "engagement_rate": 0.016028309741881765
+    }
+  ],
+  "post_type_analysis": {
+    "TEXT": {
+      "count": 3,
+      "total_impressions": 8441,
+      "total_reactions": 209,
+      "total_comments": 45,
+      "total_reshares": 168,
+      "avg_impressions": 2813.6666666666665,
+      "avg_reactions": 69.66666666666667,
+      "avg_comments": 15.0,
+      "avg_reshares": 56.0,
+      "engagement_rate": 0.04999407653121668
+    },
+    "POLL": {
+      "count": 3,
+      "total_impressions": 8938,
+      "total_reactions": 400,
+      "total_comments": 66,
+      "total_reshares": 43,
+      "avg_impressions": 2979.3333333333335,
+      "avg_reactions": 133.33333333333334,
+      "avg_comments": 22.0,
+      "avg_reshares": 14.333333333333334,
+      "engagement_rate": 0.056947863056612216
+    },
+    "IMAGE": {
+      "count": 2,
+      "total_impressions": 7356,
+      "total_reactions": 193,
+      "total_comments": 68,
+      "total_reshares": 42,
+      "avg_impressions": 3678.0,
+      "avg_reactions": 96.5,
+      "avg_comments": 34.0,
+      "avg_reshares": 21.0,
+      "engagement_rate": 0.04119086460032626
+    },
+    "VIDEO": {
+      "count": 3,
+      "total_impressions": 6842,
+      "total_reactions": 239,
+      "total_comments": 94,
+      "total_reshares": 98,
+      "avg_impressions": 2280.6666666666665,
+      "avg_reactions": 79.66666666666667,
+      "avg_comments": 31.333333333333332,
+      "avg_reshares": 32.666666666666664,
+      "engagement_rate": 0.06299327681964338
+    }
+  }
+}

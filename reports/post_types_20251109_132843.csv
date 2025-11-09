@@ -1,0 +1,5 @@
+post_type,count,avg_impressions,avg_reactions,avg_comments,avg_reshares,engagement_rate
+TEXT,3,2813.67,69.67,15.00,56.00,0.0500
+POLL,3,2979.33,133.33,22.00,14.33,0.0569
+IMAGE,2,3678.00,96.50,34.00,21.00,0.0412
+VIDEO,3,2280.67,79.67,31.33,32.67,0.0630

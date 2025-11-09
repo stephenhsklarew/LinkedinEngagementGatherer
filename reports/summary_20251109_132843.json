@@ -1,0 +1,24 @@
+{
+  "total_posts": 11,
+  "date_range_days": 30,
+  "metrics": {
+    "IMPRESSION": 31577,
+    "MEMBERS_REACHED": 19557,
+    "REACTION": 1041,
+    "COMMENT": 273,
+    "RESHARE": 351
+  },
+  "engagement_rate": 0.05272825157551382,
+  "avg_per_post": {
+    "IMPRESSION": 2870.6363636363635,
+    "MEMBERS_REACHED": 1777.909090909091,
+    "REACTION": 94.63636363636364,
+    "COMMENT": 24.818181818181817,
+    "RESHARE": 31.90909090909091
+  },
+  "engagement_breakdown": {
+    "reactions": 0.6252252252252253,
+    "comments": 0.16396396396396395,
+    "reshares": 0.21081081081081082
+  }
+}

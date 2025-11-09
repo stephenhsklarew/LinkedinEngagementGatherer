@@ -1,0 +1,86 @@
+# LinkedIn Engagement Gatherer Configuration
+
+# API Configuration
+api:
+  # Mode: "mock" for testing, "live" for real LinkedIn API
+  mode: "mock"
+
+  # Base URLs
+  base_url: "https://api.linkedin.com/rest"
+  oauth_url: "https://www.linkedin.com/oauth/v2"
+
+  # Rate limiting (requests per minute)
+  rate_limit: 60
+
+  # Timeout for API requests (seconds)
+  timeout: 30
+
+# Database Configuration
+database:
+  # Database file path (SQLite)
+  path: "data/engagement.db"
+
+  # Enable SQL query logging
+  echo: false
+
+# Data Collection Configuration
+collection:
+  # How far back to look for posts (days)
+  lookback_days: 90
+
+  # Metrics to collect
+  metrics:
+    - IMPRESSION
+    - MEMBERS_REACHED
+    - REACTION
+    - COMMENT
+    - RESHARE
+
+  # Collection schedule (cron format)
+  schedule:
+    enabled: false
+    # Run daily at 6 AM
+    cron: "0 6 * * *"
+
+# Mock Data Configuration (for testing)
+mock:
+  # Number of sample posts to generate
+  sample_posts: 20
+
+  # Date range for mock posts (days back from today)
+  date_range_days: 60
+
+  # Randomize engagement metrics
+  randomize: true
+
+  # Seed for reproducible mock data
+  random_seed: 42
+
+# Analytics Configuration
+analytics:
+  # Minimum impressions to consider a post "successful"
+  success_threshold:
+    impressions: 1000
+    engagement_rate: 0.05  # 5%
+
+  # Top N posts to show in reports
+  top_n: 10
+
+# Reporting Configuration
+reporting:
+  # Output formats: csv, json, html
+  formats:
+    - csv
+    - json
+
+  # Output directory
+  output_dir: "reports"
+
+  # Include charts in reports
+  charts: false
+
+# Logging Configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/engagement.log"
